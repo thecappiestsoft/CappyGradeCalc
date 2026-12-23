@@ -1,0 +1,30 @@
+# KapiGradeCalc – kalkulator średnich ważonych
+
+**Aplikacja: https://app.cappysoft.pl/KapiGradeCalc/**
+
+Narzędzie dla nauczyciela. Wklejasz oceny z wagami i od razu widzisz średnie, przewidywane oceny i odpowiedź na pytanie: „Co trzeba dostać, żeby mieć 4?”.
+
+Otwórz `index.html` w przeglądarce. Nie trzeba niczego instalować ani zakładać konta. Aplikacja działa po polsku i po angielsku.
+
+## Co jest w środku
+
+- **Wklejanie:** tabela z e-dziennika lub arkusza, plik CSV albo zwykłe wiersze. Wagi z nagłówka, z nawiasu przy ocenie albo z nazwy rodzaju. Wpisy „nb” i „np” są pomijane, a niezrozumiałe zaznaczone.
+- **Klasa:** średnie, przewidywane oceny, zagrożenia i osoby tuż przy progu. Wydruk i CSV.
+- **Uczeń:** próbne oceny, pomijanie poprawionych i najniższa ocena potrzebna do każdego progu. Gdy jedna ocena nie wystarczy, widać, ile szóstek trzeba.
+- **Zasady:** progi, wartość plusa i minusa, rodzaje ocen i wagi. Można je zapisać do pliku.
+- **Tryb ucznia:** kalkulator bez danych klasy, z obliczeniami krok po kroku. Nadaje się na lekcję o średniej ważonej.
+
+Wynik jest pomocniczy. Ocenę wystawia nauczyciel zgodnie ze statutem.
+
+## Dane
+
+Oceny znikają po zamknięciu karty, chyba że zaznaczysz „Pamiętaj”. Wtedy zostają w przeglądarce na tym komputerze. Nic nie jest wysyłane.
+
+## Testy
+
+    node tools/test.js
+    node tools/przegladarka.js
+
+Drugi wymaga Chrome. `node tools/ogladanie.js` zapisuje zrzuty ekranów w `tools/out`.
+
+Licencja MIT. © 2026 [CappySoft.pl](https://cappysoft.pl/)
