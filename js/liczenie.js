@@ -1,4 +1,4 @@
-/* KapiGradeCalc – czytanie wklejonych ocen, średnia ważona, progi i pytanie „co trzeba dostać?” (działa też w Node) */
+/* CappyGradeCalc – czytanie wklejonych ocen, średnia ważona, progi i pytanie „co trzeba dostać?” (działa też w Node) */
 (function (g) {
   'use strict';
   const G = {}, EPS = 1e-9, KT = g.KT || (typeof require !== 'undefined' ? require('./kapi-tool.js') : null);

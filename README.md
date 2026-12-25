@@ -1,6 +1,6 @@
-# KapiGradeCalc – kalkulator średnich ważonych
+# CappyGradeCalc – kalkulator średnich ważonych
 
-**Aplikacja: https://app.cappysoft.pl/KapiGradeCalc/**
+**Aplikacja: https://app.cappysoft.pl/CappyGradeCalc/**
 
 Narzędzie dla nauczyciela. Wklejasz oceny z wagami i od razu widzisz średnie, przewidywane oceny i odpowiedź na pytanie: „Co trzeba dostać, żeby mieć 4?”.
 
