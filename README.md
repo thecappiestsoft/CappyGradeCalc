@@ -1,5 +1,7 @@
 # CappyGradeCalc – kalkulator średnich ważonych
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyGradeCalc na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappygradecalc/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyGradeCalc/**
 
 Narzędzie dla nauczyciela. Wklejasz oceny z wagami i od razu widzisz średnie, przewidywane oceny i odpowiedź na pytanie: „Co trzeba dostać, żeby mieć 4?”.
